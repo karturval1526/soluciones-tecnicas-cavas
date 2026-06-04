@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Soluciones Técnicas CAVA</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+background:#f8fafc;
+color:#334155;
+}
+
+/* MENU */
+
+nav{
+position:fixed;
+width:100%;
+top:0;
+z-index:999;
+background:white;
+box-shadow:0 2px 15px rgba(0,0,0,.08);
+}
+
+.nav-container{
+max-width:1200px;
+margin:auto;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:18px 20px;
+}
+
+.logo{
+font-size:1.5rem;
+font-weight:700;
+color:#0f172a;
+}
+
+.logo span{
+color:#22c55e;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:30px;
+}
+
+nav a{
+text-decoration:none;
+color:#334155;
+font-weight:500;
+}
+
+.whatsapp-btn{
+background:#22c55e;
+padding:12px 20px;
+border-radius:50px;
+color:white;
+text-decoration:none;
+}
+
+/* HERO */
+
+.hero{
+height:100vh;
+
+background:
+linear-gradient(
+rgba(255,255,255,.75),
+rgba(255,255,255,.75)
+),
+
+url('imagenportadastc.png');
+
+background-size:cover;
+background-position:center;
+
+display:flex;
+align-items:center;
+justify-content:center;
+
+text-align:center;
+padding:20px;
+}
+
+.hero-content{
+max-width:850px;
+}
+
+.hero h1{
+font-size:4rem;
+color:#0f172a;
+margin-bottom:20px;
+}
+
+.hero h1 span{
+color:#22c55e;
+}
+
+.hero p{
+font-size:1.3rem;
+line-height:1.8;
+margin-bottom:35px;
+}
+
+.btn{
+display:inline-block;
+padding:15px 30px;
+background:#22c55e;
+color:white;
+text-decoration:none;
+border-radius:50px;
+font-weight:600;
+margin:10px;
+}
+
+.btn-secondary{
+display:inline-block;
+padding:15px 30px;
+background:white;
+color:#0f172a;
+text-decoration:none;
+border-radius:50px;
+font-weight:600;
+box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+/* SECCIONES */
+
+.container{
+max-width:1200px;
+margin:auto;
+padding:90px 20px;
+}
+
+.section-title{
+text-align:center;
+font-size:2.5rem;
+margin-bottom:50px;
+color:#0f172a;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+}
+
+.card{
+background:white;
+padding:35px;
+border-radius:20px;
+box-shadow:0 10px 30px rgba(0,0,0,.08);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card h3{
+color:#0d47a1;
+margin-bottom:15px;
+}
+
+/* PRECIO */
+
+.pricing{
+background:#0f172a;
+color:white;
+text-align:center;
+padding:90px 20px;
+}
+
+.price{
+font-size:5rem;
+font-weight:700;
+color:#22c55e;
+margin:20px 0;
+}
+
+.features{
+max-width:600px;
+margin:auto;
+text-align:left;
+}
+
+.features li{
+padding:12px;
+list-style:none;
+}
+
+/* CONFIANZA */
+
+.trust{
+background:#ecfdf5;
+}
+
+.trust-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.trust-box{
+background:white;
+padding:30px;
+border-radius:20px;
+box-shadow:0 5px 20px rgba(0,0,0,.05);
+}
+
+/* CONTACTO */
+
+.contact{
+text-align:center;
+}
+
+.contact-box{
+background:white;
+max-width:700px;
+margin:auto;
+padding:40px;
+border-radius:20px;
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+/* FOOTER */
+
+footer{
+background:#111827;
+color:white;
+text-align:center;
+padding:30px;
+}
+
+/* BOTON FLOTANTE */
+
+.float{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#22c55e;
+width:65px;
+height:65px;
+border-radius:50%;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:30px;
+text-decoration:none;
+color:white;
+box-shadow:0 5px 20px rgba(0,0,0,.2);
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:2.5rem;
+}
+
+.hero p{
+font-size:1rem;
+}
+
+nav ul{
+display:none;
+}
+
+.price{
+font-size:3rem;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+
+<div class="nav-container">
+
+<div class="logo">
+SOLUCIONES <span>TÉCNICAS CAVA</span>
+</div>
+
+<ul>
+<li><a href="#inicio">Inicio</a></li>
+<li><a href="#servicios">Servicios</a></li>
+<li><a href="#planes">Diseño Web</a></li>
+<li><a href="#contacto">Contacto</a></li>
+</ul>
+
+<a href="https://wa.me/573167341294" class="whatsapp-btn">
+WhatsApp
+</a>
+
+</div>
+
+</nav>
+
+<section class="hero" id="inicio">
+
+<div class="hero-content">
+
+<h1>
+Tecnología que impulsa tu negocio al <span>siguiente nivel</span>
+</h1>
+
+<p>
+Diseño web profesional, soporte técnico y soluciones digitales para empresas y emprendedores que buscan crecer con confianza.
+</p>
+
+<a href="https://wa.me/573167341294" class="btn">
+Cotizar Ahora
+</a>
+
+<a href="#servicios" class="btn-secondary">
+Ver Servicios
+</a>
+
+</div>
+
+</section>
+
+<section class="container" id="servicios">
+
+<h2 class="section-title">
+Nuestros Servicios
+</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>💻 Soporte Técnico</h3>
+<p>Diagnóstico, reparación y optimización de computadores.</p>
+</div>
+
+<div class="card">
+<h3>🚀 Diseño Web</h3>
+<p>Páginas web modernas, rápidas y profesionales.</p>
+</div>
+
+<div class="card">
+<h3>⚙️ Sistemas Operativos</h3>
+<p>Instalación de Windows y Linux.</p>
+</div>
+
+<div class="card">
+<h3>💾 Instalación SSD</h3>
+<p>Mejora el rendimiento de tu computador.</p>
+</div>
+
+<div class="card">
+<h3>🌐 Redes WiFi</h3>
+<p>Configuración y optimización de redes.</p>
+</div>
+
+<div class="card">
+<h3>🔒 Seguridad Informática</h3>
+<p>Protección y limpieza de virus.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="pricing" id="planes">
+
+<h2>Página Web Profesional</h2>
+
+<div class="price">
+$490.000
+</div>
+
+<ul class="features">
+
+<li>✅ Diseño Profesional</li>
+<li>✅ Compatible con celulares</li>
+<li>✅ Integración con WhatsApp</li>
+<li>✅ Formulario de contacto</li>
+<li>✅ SEO básico</li>
+<li>✅ Soporte inicial</li>
+
+</ul>
+
+<br>
+
+<a href="https://wa.me/573167341294" class="btn">
+Solicitar Cotización
+</a>
+
+</section>
+
+<section class="container trust">
+
+<h2 class="section-title">
+¿Por qué elegirnos?
+</h2>
+
+<div class="trust-grid">
+
+<div class="trust-box">
+<h3>🤝 Atención Personalizada</h3>
+<p>Escuchamos tus necesidades y proponemos soluciones reales.</p>
+</div>
+
+<div class="trust-box">
+<h3>⚡ Respuesta Rápida</h3>
+<p>Atención eficiente y acompañamiento permanente.</p>
+</div>
+
+<div class="trust-box">
+<h3>🔒 Confianza y Seguridad</h3>
+<p>Trabajamos con responsabilidad y transparencia.</p>
+</div>
+
+<div class="trust-box">
+<h3>📈 Enfoque en Resultados</h3>
+<p>Ayudamos a impulsar tu presencia digital.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="container contact" id="contacto">
+
+<h2 class="section-title">
+Contáctanos
+</h2>
+
+<div class="contact-box">
+
+<h3>SOLUCIONES TÉCNICAS CAVA</h3>
+
+<br>
+
+<p>📱 WhatsApp: 316 734 1294</p>
+
+<p>📍 Marinilla - Antioquia</p>
+
+<p>🌐 Diseño Web y Soluciones Tecnológicas</p>
+
+<br>
+
+<a href="https://wa.me/573167341294" class="btn">
+Hablar por WhatsApp
+</a>
+
+</div>
+
+</section>
+
+<footer>
+
+© 2026 Soluciones Técnicas CAVA - Todos los derechos reservados
+
+</footer>
+
+<a href="https://wa.me/573167341294" class="float">
+💬
+</a>
+
+</body>
+</html>
